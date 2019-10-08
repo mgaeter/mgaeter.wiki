@@ -6,6 +6,8 @@ Desarrollo:
 
 3.- Diagrama **Eléctrico**: Se adjuntan dos diagramas eléctricos, los cuales corresponden al circuito empleado para el programa "Blink" de arduino y el segundo que permite la comunicación serial del circuito, conociendo así el valor referencial entregado por el potenciómetro:
 
-![asdf](https://photos.app.goo.gl/cLzyGyfViRqE3f2X6)
+[Circuito Blink](https://photos.app.goo.gl/cLzyGyfViRqE3f2X6)
+[Circuito ReadSerial](https://photos.app.goo.gl/dj61oLjGhGUNpenJA)
 
 4.- Los códigos se adjuntan en la sección "<> Code", tanto el código de "blink" como el de "readserial".
+
