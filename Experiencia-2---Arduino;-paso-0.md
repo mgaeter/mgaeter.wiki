@@ -5,7 +5,7 @@ Desarrollo:
 2.- Potencia de trabajo del led: Para el presente corresponde a la capacidad del componente (en este caso, un diodo emisor de luz LED) de convertir la energía eléctrica en trabajo, particularmente para este caso, en luz, por tanto, corresponde a la potencia consumida o "absorbida" por el elemento del circuito, cuya unidad de medida suele ser el Watt o el kiloWatt.
 
 3.- Diagrama **Eléctrico**: Se adjuntan dos diagramas eléctricos, los cuales corresponden al circuito empleado para el programa "Blink" de arduino y el segundo que permite la comunicación serial del circuito, conociendo así el valor referencial entregado por el potenciómetro:
-![Circuito con potenciómetro](https://photos.app.goo.gl/yAKfJjd8H72RzTsn6)
-![Circuito sin potenciómetro](https://photos.app.goo.gl/cLzyGyfViRqE3f2X6)
+
+![asdf](https://photos.app.goo.gl/cLzyGyfViRqE3f2X6)
 
 4.- Los códigos se adjuntan en la sección "<> Code", tanto el código de "blink" como el de "readserial".
